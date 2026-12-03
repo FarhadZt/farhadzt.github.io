@@ -15,3 +15,10 @@
   .thesis-archive .project-intro h1 { font-size: 1.7rem; }
   .thesis-archive .stats { grid-template-columns: 1fr; }
 }
+
+.thesis-archive .thesis-figure { margin: 1.75rem auto; max-width: 100%; }
+.thesis-archive .thesis-figure > a { display: block; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; }
+.thesis-archive .thesis-figure img { display: block; width: 100%; height: auto; }
+.thesis-archive .thesis-figure figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.thesis-archive .comparison-figure { max-width: 680px; margin-top: 2rem; }
+.thesis-archive details .thesis-figure { margin-bottom: 0; }
