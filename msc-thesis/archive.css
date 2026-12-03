@@ -1,0 +1,17 @@
+.thesis-archive section { scroll-margin-top: 5rem; }
+.thesis-archive .project-intro { padding-top: 2.5rem; }
+.thesis-archive .project-intro h1 { color: var(--navy); font-size: 2.2rem; line-height: 1.2; margin: 1rem 0; max-width: 48rem; }
+.thesis-archive .eyebrow { color: var(--muted); font-size: .9rem; }
+.thesis-archive .lead { font-size: 1.2rem; color: var(--muted); }
+.thesis-archive li { margin-bottom: .6rem; }
+.thesis-archive .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 1.25rem; background: var(--accent-bg); border: 1px solid var(--line); border-radius: 6px; }
+.thesis-archive .stats strong { display: block; font-size: 1.8rem; color: var(--navy); }
+.thesis-archive .stats span { font-size: .9rem; }
+.thesis-archive details { border: 1px solid var(--line); border-radius: 6px; padding: 1rem; margin: 1rem 0; }
+.thesis-archive summary { cursor: pointer; color: var(--navy); font-weight: 600; }
+.thesis-archive details p { margin: .85rem 0 0; }
+.thesis-archive a:focus-visible, .thesis-archive summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .thesis-archive .project-intro h1 { font-size: 1.7rem; }
+  .thesis-archive .stats { grid-template-columns: 1fr; }
+}
